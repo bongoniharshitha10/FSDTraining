@@ -60,5 +60,20 @@
         <br><br>
         <button type="submit">Login</button>
     </form>
+    //validate the form using JavaScript
+    <script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+
+            if (username === '' || password === '') {
+                alert('Please fill in all fields.');
+            } else {
+                // Proceed with login logic
+                console.log('Login submitted');
+            }
+        });
+    </script>
 </body>
 </html>

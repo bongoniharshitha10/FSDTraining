@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Student Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+    </nav>
+    <h1>Login</h1>
+    <form id="loginForm">
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <br><br>
+        <button type="submit">Login</button>
+    </form>
+    <script>
+        document.getElementById("loginForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const username = document.getElementById("username").value.trim();
+    const password = document.getElementById("password").value;
+
+    try {
+        // Fetch users from user.json
+        const response = await fetch("http://localhost:3000/users");
+        const users = await response.json();
+
+        const validUser = users.find(
+            user =>
+                user.username === username &&
+                user.password === password
+        );
+
+        if (validUser) {
+            localStorage.setItem("loggedInUser", username);
+            alert("Login Successful");
+            window.location.href = "dashboard.html";
+        } else {
+            alert("Invalid Username or Password");
+        }
+    } catch (error) {
+        console.error("Error loading user data:", error);
+        alert("Unable to load user data");
+    }
+});
+    </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Add Student - Student Management System</title>
+        <link rel="stylesheet" href="styles.css">
+        </head>
+    <body>
+        <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="addStudent.html">Add Student</a>
+                <a href="viewStudents.html">View Students</a>
+                <a href="logout.html">Logout</a>
+        </nav>
+        <h1>Add Student</h1>
+        <form id="studentForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+            <label for="student_id">Student ID:</label>
+            <input type="text" id="student_id" name="student_id" required>
+            <br><br>
+            <label for="cgpa">CGPA:</label>
+            <input type="number" id="cgpa" name="cgpa" step="0.01" min="0" max="10" required>
+            <br><br>
+            <label for="branch">Branch:</label>
+            <input type="text" id="branch" name="branch" required>
+            <br><br>
+            <button type="submit">Add Student</button>
+        </form>
+        <script>
+document.getElementById("studentForm").addEventListener("submit", async function(e) {
+
+    e.preventDefault();
+
+    const student = {
+        name: document.getElementById("name").value.trim(),
+        student_id: document.getElementById("student_id").value.trim(),
+        cgpa: document.getElementById("cgpa").value,
+        branch: document.getElementById("branch").value.trim()
+    };
+
+    try {
+
+        const response = await fetch("http://localhost:3000/students", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(student)
+        });
+
+        if (response.ok) {
+            alert("Student Added Successfully");
+
+            document.getElementById("studentForm").reset();
+
+            window.location.href = "viewStudents.html";
+        } else {
+            alert("Failed to add student");
+        }
+
+    } catch (error) {
+        console.error(error);
+        alert("Error adding student. Check JSON Server.");
+    }
+});
+</script>
+        </body>
+        </html>

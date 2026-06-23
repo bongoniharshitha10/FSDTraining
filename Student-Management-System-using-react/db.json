@@ -1,0 +1,123 @@
+{
+  "users": [
+    {
+      "username": "varsha",
+      "email": "varsha@gmail.com",
+      "password": "varsha123",
+      "id": "a1pFS_tjcvo"
+    },
+    {
+      "username": "varsha",
+      "email": "varsha@gmail.com",
+      "password": "varsha567",
+      "id": "N6kBfANKD5I"
+    },
+    {
+      "username": "harshitha",
+      "email": "bongoniharshitha10@gmail.com",
+      "password": "achi0567",
+      "id": "LXxoR6mPt4w"
+    },
+    {
+      "username": "harshitha",
+      "email": "bongoniharshitha10@gmail.com",
+      "password": "achi2610",
+      "id": "fql3_VcqDCA"
+    },
+    {
+      "username": "harshitha",
+      "email": "bongoniharshitha10@gmail.com",
+      "password": "achi2610",
+      "id": "yIYJdO3sDIA"
+    },
+    {
+      "username": "harsh",
+      "email": "bongoniharshitha@gmail.com",
+      "password": "achi9999",
+      "id": "yA9JLjFSMC0"
+    },
+    {
+      "username": "student",
+      "email": "23b81a05ff@cvr.ac.in",
+      "password": "harsh123",
+      "id": "1c6Kiht8ZUs"
+    },
+    {
+      "username": "student",
+      "email": "st@gmail.com",
+      "password": "student12",
+      "id": "jEv_kzfXLSA"
+    },
+    {
+      "username": "student",
+      "email": "23b81a05fj@cvr.ac.in",
+      "password": "achi0909",
+      "id": "VSW9r8zGQwo"
+    },
+    {
+      "username": "student",
+      "email": "23b81a05fk@cvr.ac.in",
+      "password": "student123",
+      "id": "FCDtsX3LRFY"
+    },
+    {
+      "username": "student",
+      "email": "bongoni@gmail.com",
+      "password": "student123",
+      "id": "2kEf25nMXxk"
+    },
+    {
+      "username": "student",
+      "email": "ha@gmail.com",
+      "password": "harsh123",
+      "id": "8J4u40UKq4E"
+    },
+    {
+      "username": "student",
+      "email": "23b81a05@cvr.ac.in",
+      "password": "vani1234",
+      "id": "m3aSCwoSSJk"
+    },
+    {
+      "username": "harshithabongoni",
+      "email": "bongonih@gmail.com",
+      "password": "vani1234",
+      "id": "1sfisrPDqDU"
+    },
+    {
+      "username": "User1",
+      "email": "user@gmail.com",
+      "password": "user1234",
+      "id": "kCR1ogrCcNE"
+    },
+    {
+      "username": "user2",
+      "email": "user12@gmail.com",
+      "password": "user1234",
+      "id": "6Zge4t6XVRk"
+    },
+    {
+      "username": "harshitha",
+      "email": "bongoniharshith@gmail.com",
+      "password": "achi3456",
+      "id": "CBYsekQSGRY"
+    }
+  ],
+  "students": [
+    {
+      "name": "harshitha",
+      "student_id": "7",
+      "cgpa": "9.5",
+      "branch": "cse",
+      "id": "OlReliOv_zs"
+    },
+    {
+      "name": "keerthi",
+      "student_id": "9",
+      "cgpa": "9.9",
+      "branch": "CSE",
+      "id": "2HGjHSeHTSo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

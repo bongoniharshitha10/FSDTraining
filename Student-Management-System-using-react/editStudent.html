@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Edit Student - Student Management System</title>
+        <link rel="stylesheet" href="styles.css">
+        </head>
+    <body>
+        <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="addStudent.html">Add Student</a>
+                <a href="viewStudents.html">View Students</a>
+                <a href="logout.html">Logout</a>
+        </nav>
+        <h1>Edit Student</h1>
+        <form id="editForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" value="John" required>
+            <br><br>
+            <label for="student_id">Student ID:</label>
+            <input type="text" id="student_id" name="student_id" value="2" required>
+            <br><br>
+            <label for="cgpa">CGPA:</label>
+            <input type="number" id="cgpa" name="cgpa" step="0.01" min="0" max="10" value="8.8" required>
+            <br><br>
+            <label for="branch">Branch:</label>
+            <input type="text" id="branch" name="branch" value="Computer Science" required>
+            <br><br>
+            <button type="submit">Update Student</button>
+        </form>
+        <script>
+const id = localStorage.getItem("editStudentId");
+
+async function loadStudent() {
+    try {
+        const response = await fetch(
+            `http://localhost:3000/students/${id}`
+        );
+
+        const student = await response.json();
+
+        document.getElementById("name").value = student.name;
+        document.getElementById("student_id").value = student.student_id;
+        document.getElementById("cgpa").value = student.cgpa;
+        document.getElementById("branch").value = student.branch;
+
+    } catch (error) {
+        console.error(error);
+    }
+}
+
+document.getElementById("editForm")
+.addEventListener("submit", async function(e) {
+
+    e.preventDefault();
+
+    const updatedStudent = {
+        name: document.getElementById("name").value,
+        student_id: document.getElementById("student_id").value,
+        cgpa: document.getElementById("cgpa").value,
+        branch: document.getElementById("branch").value
+    };
+
+    try {
+
+        const response = await fetch(
+            `http://localhost:3000/students/${id}`,
+            {
+                method: "PUT",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(updatedStudent)
+            }
+        );
+
+        if(response.ok){
+            alert("Student Updated Successfully");
+            window.location.href = "viewStudents.html";
+        }
+
+    } catch(error){
+        console.error(error);
+    }
+});
+
+loadStudent();
+</script>
+    </body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Dashboard</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+.header{
+    background:#4CAF50;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+/* Sidebar */
+.sidebar{
+    width:200px;
+    height:100vh;
+    background:#333;
+    position:fixed;
+    padding-top:20px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    padding:10px;
+    text-decoration:none;
+}
+
+.sidebar a:hover{
+    background:#575757;
+}
+
+/* Main Content */
+.main{
+    margin-left:210px;
+    padding:20px;
+}
+
+.card{
+    background:#f4f4f4;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:5px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+<h2>Dashboard</h2>
+</div>
+
+<div class="sidebar">
+<a href="#">Home</a>
+<a href="#">Profile</a>
+<a href="#">Settings</a>
+<a href="#">Logout</a>
+</div>
+
+<div class="main">
+
+<div class="card">
+<h3>Welcome User</h3>
+<p>This is your dashboard.</p>
+</div>
+
+<div class="card">
+<h3>Total Users</h3>
+<p>150</p>
+</div>
+
+<div class="card">
+<h3>Notifications</h3>
+<p>No new notifications.</p>
+</div>
+
+</div>
+
+</body>
+</html>

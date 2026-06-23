@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Product Cards</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+
+    .container{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .card{
+        width: 250px;
+        border: 1px solid #ccc;
+        padding: 15px;
+        text-align: center;
+        border-radius: 10px;
+    }
+
+    .card img{
+        width: 100%;
+        transition: transform 0.3s ease;
+    }
+
+    .card img:hover{
+        transform: scale(1.1);
+    }
+
+    .price{
+        color: green;
+        font-size: 20px;
+    }
+
+    button{
+        padding: 10px 20px;
+        background: blue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    button:hover{
+        background: green;
+    }
+
+    @media(max-width:600px){
+        .card{
+            width: 90%;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <img src="laptop.png" alt="Product 1">
+        <h2>Laptop</h2>
+        <p class="price">₹99999</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="headph.jpg" alt="Product 2">
+        <h2>Headphones</h2>
+        <p class="price">₹1499</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+</body>
+</html>

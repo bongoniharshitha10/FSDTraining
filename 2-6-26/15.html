@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Management System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* Fade-In Animation */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+body{
+    animation:fadeIn 1s ease-in-out;
+}
+
+/* Header */
+header{
+    background:#003366;
+    color:white;
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Hero Section */
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:#f4f4f4;
+}
+
+.hero h1{
+    margin-bottom:20px;
+}
+
+.hero button{
+    padding:12px 25px;
+    border:none;
+    background:blue;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.hero button:hover{
+    background:green;
+    transform:scale(1.05);
+}
+
+/* Features */
+.features{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:40px 20px;
+    flex-wrap:wrap;
+}
+
+.feature-box{
+    width:250px;
+    padding:20px;
+    text-align:center;
+    border:1px solid #ccc;
+    border-radius:10px;
+    background:white;
+}
+
+/* Footer */
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .features{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">🎓 College Logo</div>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Students</a></li>
+            <li><a href="#">Attendance</a></li>
+            <li><a href="#">Results</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Welcome to Student Management System</h1>
+    <p>Manage student records efficiently.</p>
+    <br>
+    <button>Register</button>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+
+    <div class="feature-box">
+        <h3>Student Registration</h3>
+        <p>Register new students easily.</p>
+    </div>
+
+    <div class="feature-box">
+        <h3>Attendance</h3>
+        <p>Track attendance records.</p>
+    </div>
+
+    <div class="feature-box">
+        <h3>Results</h3>
+        <p>View and manage results.</p>
+    </div>
+
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 Student Management System</p>
+</footer>
+
+</body>
+</html>

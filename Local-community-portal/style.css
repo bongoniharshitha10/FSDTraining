@@ -1,0 +1,242 @@
+/* =====================================
+   Universal Selector
+===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* =====================================
+   Body Styling
+===================================== */
+
+body{
+    font-family:Arial, sans-serif;
+
+    background-image:
+    linear-gradient(rgba(255,255,255,0.9),
+    rgba(255,255,255,0.9)),
+    url("https://picsum.photos/1600/900");
+
+    background-size:cover;
+    background-attachment:fixed;
+
+    color:#333;
+}
+
+/* =====================================
+   Header
+===================================== */
+
+header{
+    background:linear-gradient(135deg,#2196f3,#4caf50);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    margin-bottom:15px;
+}
+
+/* =====================================
+   Navigation
+===================================== */
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* =====================================
+   H2 Styling
+===================================== */
+
+h2{
+    text-align:center;
+    margin:30px 0;
+    color:#0066cc;
+}
+
+/* =====================================
+   Cards Layout
+===================================== */
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:20px;
+}
+
+.eventCard{
+    width:300px;
+    background:white;
+    border-radius:10px;
+    padding:20px;
+    border:1px solid #ddd;
+
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+
+    transition:0.3s;
+}
+
+.eventCard:hover{
+    transform:translateY(-8px);
+}
+
+.eventCard h3,
+.eventCard p{
+    text-align:center;
+}
+
+/* =====================================
+   Gallery
+===================================== */
+
+.gallery-table{
+    width:100%;
+}
+
+.gallery-img{
+    width:250px;
+    border:4px solid #2196f3;
+    border-radius:10px;
+}
+
+/* =====================================
+   Form
+===================================== */
+
+form{
+    max-width:600px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+}
+
+input:focus,
+textarea:focus{
+    outline:3px solid orange;
+}
+
+button{
+    background:#2196f3;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#1565c0;
+}
+
+/* =====================================
+   News Columns
+===================================== */
+
+.news{
+    padding:30px;
+    column-count:2;
+    column-gap:30px;
+    column-rule:1px solid gray;
+    line-height:1.8;
+}
+
+/* =====================================
+   Table Styling
+===================================== */
+
+table{
+    width:90%;
+    margin:30px auto;
+    border-collapse:collapse;
+}
+
+th,
+td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#2196f3;
+    color:white;
+}
+
+tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+/* =====================================
+   Footer
+===================================== */
+
+footer{
+    margin-top:40px;
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* =====================================
+   Responsive Design
+===================================== */
+
+@media(max-width:768px){
+
+    nav ul{
+        flex-direction:column;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .gallery-img{
+        width:150px;
+    }
+
+    .news{
+        column-count:1;
+    }
+
+    h1{
+        font-size:24px;
+    }
+
+    h2{
+        font-size:20px;
+    }
+}

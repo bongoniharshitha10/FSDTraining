@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Community Event Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Internal CSS */
+        body{
+            background-color:#f5f7fa;
+        }
+
+        #welcomeBanner{
+            background:#0066cc;
+            color:white;
+            padding:20px;
+            text-align:center;
+            border-radius:8px;
+            margin:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<header>
+
+    <h1 style="color:rgb(0, 0, 0);">Local Community Event Portal</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="help.html" target="_blank">Help</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<!-- Main -->
+
+<main>
+
+<section id="home">
+
+    <div id="welcomeBanner">
+        Welcome to the Community Portal!
+
+        <span style="color:yellow; font-weight:bold;">
+            Special Offer: Free Entry for First 50 Registrations
+        </span>
+    </div>
+
+</section>
+
+<!-- Events Section -->
+
+<section id="events">
+
+    <h2 id="mainHeader">Upcoming Events</h2>
+
+    <div class="cards">
+
+        <div class="eventCard">
+            <h3>Music Festival</h3>
+            <p>Enjoy live performances by local artists.</p>
+        </div>
+
+        <div class="eventCard">
+            <h3>Food Fair</h3>
+            <p>Explore delicious cuisines from around the city.</p>
+        </div>
+
+        <div class="eventCard">
+            <h3>Sports Meet</h3>
+            <p>Participate in exciting games and activities.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Gallery -->
+
+<section id="gallery">
+
+    <h2>Community Event Gallery</h2>
+
+    <table class="gallery-table">
+
+        <tr>
+
+            <td>
+                <img src="music.jpeg"
+                     alt="Event Image"
+                     title="Music Festival"
+                     class="gallery-img">
+                <p>Music Festival</p>
+            </td>
+
+            <td>
+                <img src="food.jpg"
+                     alt="Event Image"
+                     title="Food Fair"
+                     class="gallery-img">
+                <p>Food Fair</p>
+            </td>
+
+            <td>
+                <img src="sports.jpg"
+                     alt="Event Image"
+                     title="Sports Meet"
+                     class="gallery-img">
+                <p>Sports Meet</p>
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>
+                <img src="art.jpg"
+                     alt="Event Image"
+                     title="Art Show"
+                     class="gallery-img">
+                <p>Art Show</p>
+            </td>
+
+            <td>
+                <img src="book.jpg"
+                     alt="Event Image"
+                     title="Book Fair"
+                     class="gallery-img">
+                <p>Book Fair</p>
+            </td>
+
+            <td>
+                <img src="workshop.jpg"
+                     alt="Event Image"
+                     title="Workshop"
+                     class="gallery-img">
+                <p>Workshop</p>
+            </td>
+
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- Registration Form -->
+
+<section id="register">
+
+    <h2>Event Registration</h2>
+
+    <form>
+
+        <input type="text"
+               placeholder="Enter Full Name"
+               required
+               autofocus>
+
+        <input type="email"
+               placeholder="Enter Email Address"
+               required>
+
+        <input type="date" required>
+
+        <select required>
+            <option>Select Event Type</option>
+            <option>Music Festival</option>
+            <option>Food Fair</option>
+            <option>Sports Meet</option>
+        </select>
+
+        <textarea placeholder="Enter Message"></textarea>
+
+        <button type="submit">
+            Register Now
+        </button>
+
+    </form>
+
+</section>
+
+<!-- News Section -->
+
+<section>
+
+    <h2>Community Bulletin</h2>
+
+    <div class="news">
+
+        The city council is organizing various activities this month
+        including awareness programs, educational workshops,
+        environmental campaigns, health camps, cultural events,
+        community meetings, and social welfare programs.
+
+        Residents are encouraged to participate actively and
+        contribute to the development of the community. Various
+        volunteer opportunities are available for interested
+        individuals.
+
+    </div>
+
+</section>
+
+<!-- Schedule Table -->
+
+<section>
+
+    <h2>Event Schedule</h2>
+
+    <table>
+
+        <tr>
+            <th>Event</th>
+            <th>Date</th>
+            <th>Venue</th>
+        </tr>
+
+        <tr>
+            <td>Music Festival</td>
+            <td>10-06-2026</td>
+            <td>Community Hall</td>
+        </tr>
+
+        <tr>
+            <td>Food Fair</td>
+            <td>15-06-2026</td>
+            <td>City Ground</td>
+        </tr>
+
+        <tr>
+            <td>Sports Meet</td>
+            <td>20-06-2026</td>
+            <td>Sports Complex</td>
+        </tr>
+
+        <tr>
+            <td>Art Show</td>
+            <td>25-06-2026</td>
+            <td>Town Gallery</td>
+        </tr>
+
+    </table>
+
+</section>
+
+</main>
+
+<!-- Footer -->
+
+<footer id="contact">
+
+    <h3>Contact Us</h3>
+
+    <p>Email: community@portal.com</p>
+    <p>Phone: +91 9876543210</p>
+
+</footer>
+
+</body>
+</html>

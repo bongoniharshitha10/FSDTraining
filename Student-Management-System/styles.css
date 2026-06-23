@@ -1,0 +1,152 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* ===== Navigation Bar ===== */
+nav {
+    background-color: #222;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+nav a {
+    color: #dcdcdc;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* ===== Headings ===== */
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    color: #222;
+}
+
+/* ===== Paragraphs ===== */
+p {
+    text-align: center;
+    font-size: 18px;
+}
+
+/* ===== Forms ===== */
+form {
+    width: 400px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Labels ===== */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* ===== Input Fields ===== */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: #555;
+}
+
+/* ===== Buttons ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #222;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+/* ===== Links ===== */
+a {
+    text-decoration: none;
+}
+
+/* ===== Tables ===== */
+table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Table Heading ===== */
+th {
+    background-color: #222;
+    color: white;
+    padding: 12px;
+}
+
+/* ===== Table Cells ===== */
+td {
+    padding: 12px;
+    text-align: center;
+}
+
+/* ===== Table Borders ===== */
+table,
+th,
+td {
+    border: 1px solid #ccc;
+}
+
+/* ===== Alternate Row Colors ===== */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* ===== Hover Effect on Rows ===== */
+tr:hover {
+    background-color: #dfe6e9;
+}
+
+/* ===== Action Buttons in Table ===== */
+td button {
+    width: auto;
+    padding: 8px 12px;
+    margin: 2px;
+}
+
+/* ===== Home Page Text ===== */
+body > p,
+body > h1 {
+    text-align: center;
+}
